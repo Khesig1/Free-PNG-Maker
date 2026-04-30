@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khesig PNG Maker</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="brand-title">Khesig PNG Maker</h1>
+        <p class="subtitle">Select an image and let AI remove the background instantly. Completely local and secure.</p>
+
+        <div class="upload-wrapper" id="dropZone">
+            <span class="upload-text">Upload Image or Drag & Drop Here</span>
+            <input type="file" id="imageInput" accept="image/png, image/jpeg, image/webp" />
+        </div>
+
+        <div class="preview-box" id="previewBox">
+            <span id="statusText">Result will be displayed here...</span>
+            <div id="loader" class="loader" style="display: none;"></div>
+            <p id="loadingText" style="display: none; color: #61dafb; margin-top: 15px;">AI model is downloading and running, please wait...</p>
+            <img id="resultImage" style="display: none;" alt="Background removed image">
+        </div>
+
+        <button id="downloadBtn" class="action-btn" style="display: none;">Download as Transparent PNG</button>
+        
+    </div>
+
+    <script type="module" src="main.js"></script>
+
+    
+</body>
+</html>
